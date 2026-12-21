@@ -3,7 +3,7 @@ namespace fs_walk;
 import std;
 import os;
 
-fn walk_diagnostic(root: const u8[:], depth: i64) -> const u8[:] {
+inline fn walk_diagnostic(root: const u8[:], depth: i64) -> const u8[:] {
     if depth < 0 || depth > 64 { return "invalid depth"; }
     if contains(root, 0) || stat_kind(root, false) != 2 { return "invalid root"; }
     return "";
@@ -19,7 +19,7 @@ recursive fn visit(root: const u8[:], depth: i64, out: u8[>..]&) -> bool {
     } }
     return true;
 }
-fn walk_tree(root: const u8[:], depth: i64, out: u8[>..]&) -> bool {
+inline fn walk_tree(root: const u8[:], depth: i64, out: u8[>..]&) -> bool {
     if walk_diagnostic(root, depth).len != 0 { return false; }
     var tmp: u8[>..] = []; if !visit(root, depth, tmp) { return false; }
     out.append(tmp); return true;
