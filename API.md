@@ -3,8 +3,12 @@
 建议导入名为 `fs_walk`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-walk_tree(input, options) -> Result
-walk_diagnostic(error) -> Diagnostic
+walk_diagnostic(root, depth) -> const u8[:]
+walk_tree(root, depth, out) -> bool
+walk_files(root, depth, out) -> bool
+walk_dirs(root, depth, out) -> bool
+count_entries(root, depth) -> i64
+total_size(root, depth) -> i64
 ```
 
 | 契约 | 含义 |

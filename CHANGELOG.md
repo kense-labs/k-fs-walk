@@ -2,6 +2,14 @@
 
 All notable changes to `k-fs-walk` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `walk_files`, `walk_dirs`, `count_entries`, and `total_size`.
+
+### Changed
+- Hoisted bounded path buffer outside per-entry loop and replaced `format` with direct `append`/`push`.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
