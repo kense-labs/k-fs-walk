@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `d72c34e239093c7e8bee0e529a145c2ed9cdcdb2`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `a7ea97a84401d4c1fb40f5efd79e5f631c33cc49`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为按标准库顺序深度优先遍历，列出链接但不递归跟随。每层目录清单限 16384 字节，路径限 4095 字节，文件名不可含换行。未模拟断电、权限切换或并发路径替换。
-- [独立判据及枚举](model.k) 生成 69 个观察值，期望为真的有 65 个，为假的有 4 个。
+- [独立判据及枚举](model.k) 生成 70 个观察值，期望为真的有 66 个，为假的有 4 个。
 - 输入边界为深度 −2 至 66，两层树及失败输出保留。
-- 契约文件 SHA-256 为 `e09d02088c387b7c462fa575656afd769bb4c11b5e70c1d8e0a4d6ffd9b8a2ce`。
+- 契约文件 SHA-256 为 `fd331a0bd726083c333c9525a2e9261d7c78cae3ffc827d1f0205a22b0073d1d`。
 
 ## 结果
 
 ```text
-states: 137 generated, 69 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=68 Evaluate=68
-VERDICT: PASS
 states: 139 generated, 70 distinct, 0 left on queue, depth 2
 actions (times enabled): Done=69 Evaluate=69
+VERDICT: PASS
+states: 141 generated, 71 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=70 Evaluate=70
 VERDICT: PASS
 ```
 
