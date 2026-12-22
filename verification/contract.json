@@ -4,5 +4,12 @@
   "mutant": [
     "    if depth < 0 || depth > 64 { return \"invalid depth\"; }",
     "    if depth < 0 || depth > 63 { return \"invalid depth\"; }"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 70,
+    "prefix": 69,
+    "previousFull": 69,
+    "previousSource": "d72c34e239093c7e8bee0e529a145c2ed9cdcdb2",
+    "preservedRowsSha256": "5292cf321da4a6e56cb3123bcd8e5425ee7e2093d0bec8341bb67f2998b1b670"
+  }
 }
